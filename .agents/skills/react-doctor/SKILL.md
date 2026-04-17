@@ -24,6 +24,22 @@ Run `npx -y react-doctor@latest . --verbose` (without `--diff`) to scan the full
 npx -y react-doctor@latest . --verbose --diff
 ```
 
+## Additional (Bun Users)
+
+Keep `npx` as the default command for portability.
+
+If your local environment uses Bun, you can run the equivalent command with `bunx`:
+
+```bash
+bunx react-doctor@latest . --verbose --diff
+```
+
+For full-project cleanup scans:
+
+```bash
+bunx react-doctor@latest . --verbose
+```
+
 | Flag        | Purpose                                       |
 | ----------- | --------------------------------------------- |
 | `.`         | Scan current directory                        |

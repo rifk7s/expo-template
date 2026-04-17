@@ -1,0 +1,25 @@
+{
+  "deadCode": false,
+  "customRulesOnly": true,
+  "ignore": {
+    "files": [
+      ".agents/**",
+      ".github/**",
+      ".vscode/**",
+      ".expo/**",
+      "node_modules/**",
+      "dist/**",
+      "web-build/**",
+      "ios/**",
+      "android/**",
+      "app-example/**",
+      "scripts/**",
+      "expo-env.d.ts",
+      "AGENTS.md",
+      "README.md",
+      "skills-lock.json",
+      "bun.lock",
+      "bun.lockb"
+    ]
+  }
+}
