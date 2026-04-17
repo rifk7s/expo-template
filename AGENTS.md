@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is an Expo Router app. AI agents working here should use the project skills in `.agents/skills/` and the matching links in `.claude/skills/` when the task matches the skill domain.
+This repository is an Expo Router app. AI agents working here should use the project skills in `.agents/skills/` when the task matches the skill domain.
 
 ## How To Use Skills
 
