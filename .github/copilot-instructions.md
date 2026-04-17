@@ -23,3 +23,12 @@ rtk gain --history    # Per-command savings history
 rtk discover          # Find missed rtk opportunities
 rtk proxy <cmd>       # Run raw (no filtering) but track usage
 ```
+
+## Writing Policy
+
+Follow the source policy in `.agents/policies/anti-slop-writing/` and keep responses:
+
+- natural, concrete, and to the point
+- free of AI-template phrasing and generic closings
+- grounded in real details like numbers, steps, and outcomes
+- concise for technical answers
